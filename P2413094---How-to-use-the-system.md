@@ -1,1 +1,3 @@
 This part of the wiki shall describe how to use the system and its individual functions. See below for more:
+
+* View book - The user when they are on the home page, will click the first 'Click me!' button which will redirect to the Book Link page, allowing the user to not only view a list of books, but clicking on an individual book will redirect the user to a site where they can view the book. There is also a 'Main Menu' button which allows the user to return to the home page when they are finished onthe current page. 
