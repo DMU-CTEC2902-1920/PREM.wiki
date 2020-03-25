@@ -1,3 +1,22 @@
 This part of the wiki shall describe how to use the system and its individual functions. See below for more:
 
+Home page - user can:
+* click on the 'Click me!' link underneath one of the images to view information about the book
+* click on the first 'Click me!' button which will redirect them to the Book Link page
+* click the second 'Click me!' button which will allow the user to add a new book
+* click 'About' to view information about the website
+* click 'Contact' to view information about the how to contact the owner(s) of the site
+
+To create a new account:
+* User clicks 'Register' button on the home page 
+* Enter in email and password 
+* New account is created 
+
+To log in:
+* User clicks 'Log in' button on the home page 
+* Enter in email and password 
+* User is logged in 
+
+view links where it can be purchased (e.g. on Amazon), view reviews about the book 
+
 * View book - The user when they are on the home page, will click the first 'Click me!' button which will redirect to the Book Link page, allowing the user to not only view a list of books, but clicking on an individual book will redirect the user to a site where they can view the book. There is also a 'Main Menu' button which allows the user to return to the home page when they are finished onthe current page. 
