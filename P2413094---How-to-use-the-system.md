@@ -17,6 +17,19 @@ To log in:
 * Enter in email and password 
 * User is logged in 
 
+To view a book:
+* User clicks first 'Click me!' button on home page 
+* User clicks the 'Read here >>' link that corresponds to the book that they wish to view 
+* User is redirected to a page with the book displayed 
+
+To add a new book:
+* User clicks second 'Click me!' button home page 
+* User enters in the appropriate information 
+* User clicks 'Submit' button 
+* New book is added to database
+* User is redirected back to home page
+
+
 view links where it can be purchased (e.g. on Amazon), view reviews about the book 
 
 * View book - The user when they are on the home page, will click the first 'Click me!' button which will redirect to the Book Link page, allowing the user to not only view a list of books, but clicking on an individual book will redirect the user to a site where they can view the book. There is also a 'Main Menu' button which allows the user to return to the home page when they are finished onthe current page. 
