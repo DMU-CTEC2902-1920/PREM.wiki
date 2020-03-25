@@ -41,6 +41,8 @@ View book link:
 * User is redirected to the corresponding site with purchase options for the book 
 * Popup is displayed displaying a message about the rating 
 
-view links where it can be purchased (e.g. on Amazon), view reviews about the book 
-
-* View book - The user when they are on the home page, will click the first 'Click me!' button which will redirect to the Book Link page, allowing the user to not only view a list of books, but clicking on an individual book will redirect the user to a site where they can view the book. There is also a 'Main Menu' button which allows the user to return to the home page when they are finished onthe current page. 
+* View book:
+* User clicks the first 'Click me!' button 
+* User is redirected to the Book Link page, 
+* User clicks on 'Read here >>' link that corresponds to the book that they wish to view  
+* User is redirected to page where book is displayed 
