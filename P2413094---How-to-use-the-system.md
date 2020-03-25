@@ -29,6 +29,17 @@ To add a new book:
 * New book is added to database
 * User is redirected back to home page
 
+Add book rating:
+* User clicks 'Click me!' link underneath the image of the book that they want to add a rating about 
+* User clicks on the number that they wish to submit as their rating  
+* User clicks 'Submit' button 
+* Popup is displayed displaying a message about the rating 
+
+View book link:
+* User clicks 'Click me!' link underneath the image of the book that they want to view links where they can buy it  
+* User clicks on either the 'Amazon' or 'Blackwells' button   
+* User is redirected to the corresponding site with purchase options for the book 
+* Popup is displayed displaying a message about the rating 
 
 view links where it can be purchased (e.g. on Amazon), view reviews about the book 
 
