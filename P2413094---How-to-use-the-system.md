@@ -41,7 +41,7 @@ View book link:
 * User is redirected to the corresponding site with purchase options for the book 
 * Popup is displayed displaying a message about the rating 
 
-* View book:
+View book:
 * User clicks the first 'Click me!' button 
 * User is redirected to the Book Link page, 
 * User clicks on 'Read here >>' link that corresponds to the book that they wish to view  
